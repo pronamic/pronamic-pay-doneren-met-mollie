@@ -9,9 +9,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.9.0] - 2026-12-23
+
 ### Changed
 
 - Modernized the plugin structure following the SolveBeam WordPress plugin boilerplate: the bootstrap code moved to `psr-4/Plugin.php`, strict types, PHPStan and Rector were added.
+- Updated the PayPal and Triodos Bank logos to their new branding.
+- The plugin package is considerably smaller, because the Triodos Bank card background no longer contains a 2.2 MB image.
+
+### Fixed
+
+- The Mollie manual URL is now translated on `init`, which prevents a notice about translations being loaded too early.
+
+### Composer
+
+- Changed `wp-pay/core` from `v4.35.0` to `v4.37.1`.
+	Release notes: https://github.com/pronamic/wp-pay-core/releases/tag/v4.37.1
+- Changed `pronamic/wp-pay-logos` from `v2.3.2` to `v2.3.4`.
+	Release notes: https://github.com/pronamic/wp-pay-logos/releases/tag/v2.3.4
+
+Full set of changes: [`1.8.0...1.9.0`][1.9.0]
+
+[1.9.0]: https://github.com/pronamic/pronamic-pay-doneren-met-mollie/compare/v1.8.0...v1.9.0
 
 ## [1.8.0] - 2026-11-04
 
