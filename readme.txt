@@ -4,7 +4,7 @@ Tags: pronamic, mollie, donation, form, payment
 Requires at least: 6.6
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.9.0
+Stable tag: 1.9.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -55,6 +55,21 @@ This plugin provides the link between WordPress and payment provider Mollie. To 
 <!-- Start changelog -->
 
 ### [Unreleased]
+
+### [1.9.1] - 2026-12-28
+
+#### Fixed
+
+- Amounts entered with a decimal comma or thousands separators, such as `25,00` and `1.250,00`, no longer result in an error when submitting a form.
+
+#### Composer
+
+- Changed `pronamic/wp-pronamic-forms` from `v2.1.2` to `v2.1.4`.
+	Release notes: https://github.com/pronamic/pronamic-forms/releases/tag/v2.1.4
+
+Full set of changes: [`1.9.0...1.9.1`][1.9.1]
+
+[1.9.1]: https://github.com/pronamic/pronamic-pay-doneren-met-mollie/compare/v1.9.0...v1.9.1
 
 ### [1.9.0] - 2026-12-23
 

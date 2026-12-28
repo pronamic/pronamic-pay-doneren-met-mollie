@@ -9,6 +9,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.9.1] - 2026-12-28
+
+### Fixed
+
+- Amounts entered with a decimal comma or thousands separators, such as `25,00` and `1.250,00`, no longer result in an error when submitting a form.
+
+### Composer
+
+- Changed `pronamic/wp-pronamic-forms` from `v2.1.2` to `v2.1.4`.
+	Release notes: https://github.com/pronamic/pronamic-forms/releases/tag/v2.1.4
+
+Full set of changes: [`1.9.0...1.9.1`][1.9.1]
+
+[1.9.1]: https://github.com/pronamic/pronamic-pay-doneren-met-mollie/compare/v1.9.0...v1.9.1
+
 ## [1.9.0] - 2026-12-23
 
 ### Changed
